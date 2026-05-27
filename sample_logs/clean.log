@@ -1,0 +1,10 @@
+May 27 09:01:11 web01 sshd[1201]: Accepted password for alice from 192.168.1.20 port 51001 ssh2
+May 27 09:15:02 web01 sshd[1210]: Accepted password for bob from 192.168.1.10 port 51010 ssh2
+May 27 09:22:31 web01 sshd[1222]: Failed password for bob from 192.168.1.10 port 51015 ssh2
+May 27 09:22:39 web01 sshd[1223]: Accepted password for bob from 192.168.1.10 port 51016 ssh2
+May 27 10:00:01 web01 CRON[1300]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 27 11:30:45 web01 sudo:    alice : TTY=pts/1 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+May 27 12:05:10 web01 sshd[1410]: Accepted password for alice from 192.168.1.20 port 51030 ssh2
+May 27 13:00:01 web01 CRON[1500]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 27 17:45:22 web01 sshd[1610]: Accepted password for bob from 192.168.1.10 port 51050 ssh2
+May 27 18:10:33 web01 sshd[1620]: Accepted password for alice from 192.168.1.20 port 51060 ssh2
